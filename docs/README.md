@@ -14,6 +14,7 @@ Research date: **December 2026**. Platform limits and model IDs change, so re-ch
 | 04 | [Agent Console](04-agent-console.md) | Listing `.claude/agents`, calling Claude from a function, tools, long jobs via background functions, password gate, one-repo fine-grained token, path allow-list, rate limits, Approve → commit → redeploy |
 | 05 | [Testing and accessibility](05-testing-and-accessibility.md) | Test pyramid, mocks, Playwright + axe + Lighthouse, WCAG 2.2 AA checklist for chat, diff viewer and PWA |
 | 06 | [API keys and secrets](06-api-keys-and-secrets.md) | Which keys are needed, how to create them and where to put them |
+| – | [Expert roster](expert-roster.md) | The agent team (13 roles), each role's job, and which agents share each skill |
 
 ## Key decisions (summary)
 
